@@ -39,3 +39,4 @@
 - 貝殼放大
 - 財報狗
 - 風傳媒
+- 關鍵評論網 <http://www.thenewslens.com/>

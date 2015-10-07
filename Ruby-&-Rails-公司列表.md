@@ -12,7 +12,7 @@
 - GoodLife
 - hypo
 - ikala
-- Jungllle
+- Jungllle <http://jungllle.com>
 - kktix
 - livehouse.in
 - MaiCoin

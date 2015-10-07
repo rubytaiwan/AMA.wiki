@@ -30,11 +30,11 @@
 - 夢享
 - 女人迷
 - 布魯貝克
-- 愛料理 <https://icook.tw/>
+- 愛料理 <https://newsroom.icook.tw/jobs?ref=icook-footer>
 - 我印
 - 手打拍賣
-- 果實夥伴 <http://www.onead.com.tw/>
+- 果實夥伴 <http://www.onead.com.tw/jobs/>
 - 貝殼放大
 - 財報狗
 - 風傳媒
-- 關鍵評論網 <http://www.thenewslens.com/>
+- 關鍵評論網 <http://www.thenewslens.com/jobs>

@@ -11,7 +11,6 @@
 - Faria
 - GoodLife
 - hypo
-- icook
 - ikala
 - Jungllle
 - kktix
@@ -22,7 +21,6 @@
 - rtaiwanr
 - sinlead
 - Snupped
-- TNL
 - tripmoment
 - T客邦
 - u3d
@@ -32,10 +30,10 @@
 - 夢享
 - 女人迷
 - 布魯貝克
-- 愛料理
+- 愛料理 <https://icook.tw/>
 - 我印
 - 手打拍賣
-- 果實夥伴
+- 果實夥伴 <http://www.onead.com.tw/>
 - 貝殼放大
 - 財報狗
 - 風傳媒

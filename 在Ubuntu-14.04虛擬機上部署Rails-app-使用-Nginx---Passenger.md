@@ -1,27 +1,34 @@
-# 前置作業
-1.確保所有資料都在最新的狀態，並安裝必要軟體:
->$ sudo apt-get update
+## 前置作業
 
->$ sudo apt-get install git-core curl zlib1g-dev build-essential libssl-dev libreadline-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev libcurl4-openssl-dev python-software-properties
+#### 1.確保所有資料都在最新的狀態，並安裝必要軟體:
 
-2.安裝 Ruby:
-可選擇使用rbenv或RVM。這裡的機器是使用 rbenv，不過部署上差別應該只在於Passenger使用Ruby的路徑。
+終端機輸入指令：
 
-3.安裝資料庫軟體:
-選擇mysql或postgresql，記得搭配對應的gem、更改Rails app的database.yml。
+```
+$ sudo apt-get update
+$ sudo apt-get install git-core curl zlib1g-dev build-essential libssl-dev libreadline-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev libcurl4-openssl-dev python-software-properties
+```
 
-4.如果要搭配SSH、VPS使用也可看過本篇再參考以下網址:
+#### 2.安裝 Ruby
 
-https://ihower.tw/rails4/deployment.html
+可選擇使用[rbenv](https://github.com/sstephenson/rbenv)或[rvm](https://rvm.io/)。這裡的機器是使用rbenv，不過部署上差別應該只在於Passenger使用Ruby的路徑。
 
-http://motion-express.com/blog/20150421-deploy-rails-to-vps
+#### 3.安裝資料庫軟體
 
-# Passenger + Nginx
+選擇mysql或postgresql，記得搭配對應的gem、更改Rails的`database.yml`。
+
+#### 4.搭配SSH、VPS使用
+
+可看過本篇再參考[ihower](https://ihower.tw/rails4/deployment.html)和[Motion Express](http://motion-express.com/blog/20150421-deploy-rails-to-vps)的教學文章。
+
+## Passenger + Nginx
 
 1.安裝:
->$ sudo gem install bundler passenger --no-ri --no-rdoc
 
->$ sudo passenger-install-nginx-module
+```
+$ sudo gem install bundler passenger --no-ri --no-rdoc
+$ sudo passenger-install-nginx-module
+```
 
 ![選擇Ruby](https://lh5.googleusercontent.com/ElDa1QwfrChnocGsoI86hDjXkWxs77qynByu5UJY-nMEunWwlXkCuIK611w_BF0LBWzNtS2zkbD5S-S9db27JLE3lCBc5lDnF5D-GLD-nyaqEVgdwYB9-Cn34PAtTOerkO6MW_8M)
 
@@ -37,27 +44,26 @@ http://motion-express.com/blog/20150421-deploy-rails-to-vps
 
 2.安裝完成後設定腳本:
 
->$ wget -O init-deb.sh http://www.linode.com/docs/assets/1139-init-deb.sh
-
->$ sudo mv init-deb.sh /etc/init.d/nginx
-
->$ sudo chmod +x /etc/init.d/nginx
-
->$ sudo /usr/sbin/update-rc.d -f nginx defaults
+```
+$ wget -O init-deb.sh http://www.linode.com/docs/assets/1139-init-deb.sh
+$ sudo mv init-deb.sh /etc/init.d/nginx
+$ sudo chmod +x /etc/init.d/nginx
+$ sudo /usr/sbin/update-rc.d -f nginx defaults
+```
 
 3.接著可以使用以下指令啟動、關閉、重啟server
 
->$ sudo service nginx start
-
->$ sudo service nginx stop
-
->$ sudo service nginx restart
+```
+$ sudo service nginx start
+$ sudo service nginx stop
+$ sudo service nginx restart
+```
 
 最後在瀏覽器輸入你的ip看到以下畫面表示安裝成功:
 
 ![nginx start](https://lh6.googleusercontent.com/q1TxlRZOkVvb9OyDfcJd34Vkm2nbZfkT3g1eAvPmJF_nl2D2Jmpg_CiaDSX9ojLQyP8XOJSOe0Yu1WHy_jP-fKpmr5NGOZ9YNtN-v8gCLQofnyhg49JmHhRfCYNXDu1yvnzOMGnr)
 
-# 設定Nginx
+## 設定Nginx
 
 1.修改`/opt/nginx/conf/nginx.conf`:
 
@@ -71,19 +77,21 @@ e.g. `/home/rails/.rbenv/shims/ruby`  rails是你的使用者名稱
 
 ![nginx.conf](https://lh5.googleusercontent.com/_St60ui99W6J67V0plCVtIS9pRXQxgHxKxP7MVEwn53CLjeFFALfsTGNKHD7veAsAAlKH748ZHhmL1LZHG8PkoG0Ix6cQhovmyVvTtGyhQ_RbyOERsjy7evnslBZcSzCO6tk1n1Y)
 
-`listen`是你使用的port
+- `listen`是你使用的port
 
-`server_name`是你得domain
+- `server_name`是你的domain
 
-`root`是Rails app的路徑，請注意位置是Rails app的public資料夾
+- `root`是Rails app的路徑，請注意位置是Rails app的public資料夾
 
-`passenger_env_var SECRET_KEY_BASE`可以使用在你的專案下執行`rake secret`產生的secret key
+- `passenger_env_var SECRET_KEY_BASE`可以使用在你的專案下執行`rake secret`產生的secret key
 
 接著location這塊block請註解起來，儲存後完成設定。
 
 請注意你的Rails app的使用權限，參考以下指令:
 
->$ chmod g+x,o+x /home/rails/deploy/railsapp
+```
+$ chmod g+x,o+x /home/rails/deploy/railsapp
+```
 
 接下來`sudo service nginx restart`應該會看到網頁的畫面了。
 
@@ -91,21 +99,28 @@ e.g. `/home/rails/.rbenv/shims/ruby`  rails是你的使用者名稱
 
 2.建立資料庫，在你的Rails app下執行下列命令:
 
->$ RAILS_ENV=production rake db:create
+```
+$ RAILS_ENV=production rake db:create
+$ RAILS_ENV=production rake db:migrate
+```
 
->$ RAILS_ENV=production rake db:migrate
+如果你有設定`seed.rb`也可直接執行:
 
-如果你有設定seed.rb也可直接執行:
-
->$ RAILS_ENV=production rake db:reset
+```
+$ RAILS_ENV=production rake db:reset
+```
 
 如果有需要使用js、css、圖檔等，我們也必須設定`Assets Pipeline`，請執行下列指令:
 
->$ RAILS_ENV=production bin/rake assets:precompile
+```
+$ RAILS_ENV=production bin/rake assets:precompile
+```
 
 但是在production中是不處理靜態檔案的，所以必須在Rails app下的`config/environments/production.rb`加入以下設定:
 
->config.serve_static_assets = true
+```
+config.serve_static_assets = true
+```
 
 如果原本就有且為false，改成true就好。
 

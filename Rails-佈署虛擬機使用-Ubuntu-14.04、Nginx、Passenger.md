@@ -100,14 +100,14 @@ $ chmod g+x,o+x /home/rails/deploy/railsapp
 2.建立資料庫，在你的Rails app下執行下列命令:
 
 ```
-$ RAILS_ENV=production rake db:create
-$ RAILS_ENV=production rake db:migrate
+$ RAILS_ENV=production bin/rake db:create
+$ RAILS_ENV=production bin/rake db:migrate
 ```
 
 如果你有設定`seed.rb`也可直接執行:
 
 ```
-$ RAILS_ENV=production rake db:reset
+$ RAILS_ENV=production bin/rake db:reset
 ```
 
 如果有需要使用js、css、圖檔等，我們也必須設定`Assets Pipeline`，請執行下列指令:

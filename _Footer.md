@@ -1,1 +1,1 @@
-[[Tutorials]] | [[Home]]
+[[Tutorials]] | [[Companies]] | [[Home]]

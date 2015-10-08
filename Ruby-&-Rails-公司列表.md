@@ -17,7 +17,8 @@
 - livehouse.in
 - MaiCoin
 - OptimusDev
-- oursky
+- our sky
+- Polydice, Inc. - Known as 「[iCook 愛料理](https://icook.tw)」 and [we're hiring](https://newsroom.icook.tw/jobs?ref=rubytaiwan)
 - rtaiwanr
 - sinlead
 - Snupped
@@ -30,7 +31,6 @@
 - 夢享
 - 女人迷
 - 布魯貝克
-- 愛料理 <https://newsroom.icook.tw/jobs?ref=icook-footer>
 - 我印
 - 手打拍賣
 - 果實夥伴 <http://www.onead.com.tw/jobs/>

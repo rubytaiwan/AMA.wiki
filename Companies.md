@@ -1,40 +1,41 @@
 按字母排序，歡迎幫忙加上網址。
 
-- 5xruby
-- ABAgile  [www.abagile.com](https://www.abagile.com/)（歡迎 junior 前來聊聊 :smile: :point_right: [jobs](http://jobs.ruby.tw/jobs/267-rails-developer-%E7%9D%BF%E5%82%91%E5%9C%8B%E9%9A%9B%E5%95%86%E6%A5%AD%E6%9C%8D%E5%8B%99%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8)）
-- akatsuki
-- Bitoex
-- blue
-- cardinal
-- CodeGreen
-- codementor
-- Faria
-- GoodLife
-- hypo
-- ikala
-- Jungllle <http://jungllle.com>
-- kktix
-- livehouse.in
-- MaiCoin
-- OptimusDev
-- our sky
+- [5xruby](http://5xruby.tw/)
+- [ABAgile](https://www.abagile.com/)（歡迎 junior 前來聊聊 :smile: :point_right: [jobs](http://jobs.ruby.tw/jobs/267-rails-developer-%E7%9D%BF%E5%82%91%E5%9C%8B%E9%9A%9B%E5%95%86%E6%A5%AD%E6%9C%8D%E5%8B%99%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8)）
+- [akatsuki 曉數碼](http://aktsk.com.tw/)
+- [Bitoex](https://www.bitoex.com/)
+- [Cardinal Blue](http://cardinalblue.com/)
+- [CodeGreen](http://codegreenit.com/)
+- codementor 
+- [Faria](http://faria.co/)
+- [Growth School](http://www.growthschool.com/)
+- [GoodLife 好生活](http://goodlife.tw/)
+- [hypo](http://hypo.cc/)
+- [ikala](http://www.ikala.tv/)
+- [Jungllle](http://jungllle.com)
+- [kktix](https://kktix.com/)
+- [livehouse.in](https://livehouse.in/)
+- [MaiCoin](https://www.maicoin.com/zh-TW)
+- [Optimis](http://www.optimiscorp.com/)
+- [oursky](https://oursky.com/)
 - Polydice, Inc. - Known as 「[iCook 愛料理](https://icook.tw)」 and [we're hiring](https://newsroom.icook.tw/jobs?ref=rubytaiwan)
-- rtaiwanr
-- sinlead
-- Snupped
-- tripmoment
-- T客邦
-- u3d
-- uknowiknow
-- vpon
-- 三立電視台 <https://setjob.herokuapp.com/>
-- 夢享
-- 女人迷
+- [rtaiwanr](http://www.rtaiwanr.com/)
+- [sinlead](http://www.sinlead.com/)
+- [Snapask](http://appedu.co/)
+- [Snupped](https://www.snupped.com/tw)
+- [時刻旅行 Tripmoment](http://tripmoment.com/)
+- [T客邦](http://www.techbang.com/)
+- [u3d](http://www.u3dspace.com/tw/index.html)
+- [你知我知好學網 uknowiknow](http://uknowiknow.com/)
+- [vpon](http://www.vpon.com/zh-tw/)
+- [三立電視台](https://setjob.herokuapp.com/)
+- [夢享](https://wish8.com/)
+- [女人迷 womany](http://womany.net/)
 - 布魯貝克
-- 我印
-- 手打拍賣
-- 果實夥伴 <http://www.onead.com.tw/jobs/>
-- 貝殼放大
-- 財報狗
-- 風傳媒
-- 關鍵評論網 <http://www.thenewslens.com/jobs>
+- [我印 Commandp](https://commandp.com/)
+- [手打拍賣](https://solda.io/)
+- [果實夥伴](http://www.onead.com.tw/jobs/)
+- [貝殼放大](http://www.backer-founder.com/)
+- [財報狗](http://statementdog.com/)
+- [風傳媒](http://www.storm.mg/)
+- [關鍵評論網](http://www.thenewslens.com/jobs)

@@ -17,7 +17,7 @@
 - [i-TRUE](http://www.itrue.com.tw/)
 - [Jungllle](http://jungllle.com)
 - [KKTIX](https://kktix.com/)
-- [livehouse.in](https://livehouse.in/)
+- [livehouse.in](https://livehouse.in/) [Come and Join Us!](https://livehouse.in/recruit) :crown: 
 - [MaiCoin](https://www.maicoin.com/zh-TW)
 - [Optimis](http://www.optimiscorp.com/)
 - [oSolve](http://osolve.com/)

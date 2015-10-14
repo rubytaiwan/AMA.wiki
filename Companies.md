@@ -33,7 +33,7 @@
 - [三立電視台](https://setjob.herokuapp.com/)
 - [夢享](https://wish8.com/)
 - [女人迷 womany](http://womany.net/)
-- 布魯貝克
+- 布魯貝克 - [排一下](http://waitable.tw)
 - [我印 commandp](https://commandp.com/)
 - [手打拍賣](https://solda.io/)
 - [果實夥伴](http://www.onead.com.tw/jobs/)

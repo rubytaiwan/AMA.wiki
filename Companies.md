@@ -17,7 +17,7 @@
 - [livehouse.in](https://livehouse.in/)
 - [MaiCoin](https://www.maicoin.com/zh-TW)
 - [Optimis](http://www.optimiscorp.com/)
-- [oSolve](oSolve)
+- [oSolve](http://osolve.com/)
 - [oursky](https://oursky.com/)
 - Polydice, Inc. - Known as 「[iCook 愛料理](https://icook.tw)」 and [we're hiring](https://newsroom.icook.tw/jobs?ref=rubytaiwan)
 - [rtaiwanr](http://www.rtaiwanr.com/)

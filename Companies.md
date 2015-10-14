@@ -39,3 +39,4 @@
 - [財報狗](http://statementdog.com/)
 - [風傳媒](http://www.storm.mg/)
 - [關鍵評論網](http://www.thenewslens.com/jobs)
+- [Sinlead 順立智慧股份有限公司](http://www.sinlead.com/recruit.html)

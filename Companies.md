@@ -13,7 +13,7 @@
 - [hypo](http://hypo.cc/)
 - [ikala](http://www.ikala.tv/)
 - [Jungllle](http://jungllle.com)
-- [kktix](https://kktix.com/)
+- [KKTIX](https://kktix.com/)
 - [livehouse.in](https://livehouse.in/)
 - [MaiCoin](https://www.maicoin.com/zh-TW)
 - [Optimis](http://www.optimiscorp.com/)

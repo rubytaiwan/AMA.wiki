@@ -1,6 +1,6 @@
 按字母排序，歡迎幫忙加上網址。
 
-- [5xruby](http://5xruby.tw/)
+- [5xRuby 五倍紅寶石](http://5xruby.tw/) (誠徵 Rails 工程師 [傳送門](http://5xruby.tw/posts/recruit-senior-rails-developers))
 - [ABAgile](https://www.abagile.com/)（歡迎 junior 前來聊聊 :smile: :point_right: [jobs](http://jobs.ruby.tw/jobs/267-rails-developer-%E7%9D%BF%E5%82%91%E5%9C%8B%E9%9A%9B%E5%95%86%E6%A5%AD%E6%9C%8D%E5%8B%99%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8)）
 - [akatsuki 曉數碼](http://aktsk.com.tw/)
 - [Bitoex](https://www.bitoex.com/)

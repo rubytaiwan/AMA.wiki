@@ -20,7 +20,7 @@
 - [oursky](https://oursky.com/)
 - Polydice, Inc. - Known as 「[iCook 愛料理](https://icook.tw)」 and [we're hiring](https://newsroom.icook.tw/jobs?ref=rubytaiwan)
 - [rtaiwanr](http://www.rtaiwanr.com/)
-- [sinlead](http://www.sinlead.com/)
+- [Sinlead 順立智慧股份有限公司](http://www.sinlead.com/recruit.html)
 - [Snapask](http://appedu.co/)
 - [Snupped](https://www.snupped.com/tw)
 - [時刻旅行 Tripmoment](http://tripmoment.com/)
@@ -39,4 +39,3 @@
 - [財報狗](http://statementdog.com/)
 - [風傳媒](http://www.storm.mg/)
 - [關鍵評論網](http://www.thenewslens.com/jobs)
-- [Sinlead 順立智慧股份有限公司](http://www.sinlead.com/recruit.html)

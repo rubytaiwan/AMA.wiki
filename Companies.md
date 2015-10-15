@@ -17,7 +17,7 @@
 - [ikala](http://www.ikala.tv/)
 - [i-TRUE](http://www.itrue.com.tw/)
 - [Jungllle](http://jungllle.com)
-- [KKTIX](https://kktix.com/)
+- [KKTIX](https://kktix.com/) - :cat2: [Jobs](http://jobs.kktix.cc/) :cat2:
 - [livehouse.in](https://livehouse.in/) - :crown: [Come and Join Us!](https://livehouse.in/recruit) :crown: 
 - [MaiCoin](https://www.maicoin.com/zh-TW)
 - [Optimis](http://www.optimiscorp.com/)

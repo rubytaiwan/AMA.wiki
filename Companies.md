@@ -41,6 +41,7 @@
 - 布魯貝克 - [排一下](http://waitable.tw)
 - [我印 commandp](https://commandp.com/)
 - [手打拍賣](https://solda.io/)
+- [凌典科技](https://www.ptt.cc/bbs/Ruby/M.1444253875.A.6B0.html)- hiring
 - [果實夥伴](http://www.onead.com.tw/jobs/)
 - [貝殼放大](http://www.backer-founder.com/)
 - [財報狗](http://statementdog.com/)

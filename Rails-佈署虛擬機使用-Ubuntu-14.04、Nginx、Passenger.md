@@ -32,13 +32,13 @@ $ sudo passenger-install-nginx-module
 
 注意：
 
-由於rbenv、RVM這些版本控管系統是針對當前使用者安裝的，在這直接使用`sudo`的話，root可能會出現沒有`gem`這個指令的錯誤。
+由於rbenv、RVM這些版本控管系統是針對當前使用者安裝Ruby的，在這直接使用`sudo`的話，root可能會出現沒有`gem`這個指令的錯誤。
 
 以RVM來看：
 
-雖然有安裝全域Ruby的方法，但是一般`Ubuntu`安裝套件並不建議這麼做。不過`nginx`是必須安裝在root的套件，而我們要使用的是配合`passenger`(是一個 gem)的`nginx`，所以這時就需要`rvmsudo`來暫時讓root可以使用RVM下載的Ruby來安裝`passenger`，並且接下來再使用`rvmsudo`來安裝`nginx`，才能正確安裝(請注意上面的指令是讓 nginx 配合 passenger 進行安裝)。
+雖然有安裝全域Ruby的方法，但是一般`Ubuntu`安裝套件並不建議這麼做。不過`nginx`是必須安裝在root的套件，而我們要使用的是配合`passenger`(是一個 gem)的`nginx`，所以這時就需要`rvmsudo`來暫時讓root可以使用RVM安裝的Ruby來安裝`passenger`，並且接下來再使用`rvmsudo`來安裝`nginx`，才能正確安裝(請注意上面的指令是讓`nginx`配合`passenger`進行安裝)。
 
-以下是`nginx`的安裝畫面流程：
+以下是nginx的安裝畫面流程：
 
 ![選擇Ruby](https://lh5.googleusercontent.com/ElDa1QwfrChnocGsoI86hDjXkWxs77qynByu5UJY-nMEunWwlXkCuIK611w_BF0LBWzNtS2zkbD5S-S9db27JLE3lCBc5lDnF5D-GLD-nyaqEVgdwYB9-Cn34PAtTOerkO6MW_8M)
 
@@ -85,7 +85,7 @@ e.g. `/home/rails/.rbenv/shims/ruby`  rails是你的使用者名稱
 
 注意：
 
-如果你是使用`rvmsudo`安裝`passenger + nginx`，你的`passemger_ruby`則應該已經指向
+如果你是使用`rvmsudo`安裝`passenger + nginx`，你的`passenger_ruby`則應該已經指向
 `/.rvm`的Ruby路徑，理論上不需修改。
 
 接著修改sever block：

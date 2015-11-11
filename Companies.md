@@ -19,6 +19,7 @@
 - [i-TRUE](http://www.itrue.com.tw/)
 - [Jungllle](http://jungllle.com)
 - [KKTIX](https://kktix.com/) - :cat2::cat2::cat2::cat2::cat2: [Jobs](http://jobs.kktix.cc/) :cat2::cat2::cat2::cat2::cat2:
+- [臉紅紅](https://lianhonghong.com)
 - [Listia](https://www.listia.com)
 - [livehouse.in](https://livehouse.in/) - :crown: [Come and Join Us!](https://livehouse.in/recruit) :crown: 
 - [MaiCoin](https://www.maicoin.com/zh-TW)

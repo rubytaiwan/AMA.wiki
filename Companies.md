@@ -6,6 +6,7 @@
 - [ALFRED 呼叫阿福](https://getalfred.com/)
 - [ALPHA Camp](https://alphacamp.co)
 - [Bitoex](https://www.bitoex.com/)
+- [幫你優 BoniO Inc.](https://www.facebook.com/bonio.tw) = [PaGamO](https://official.pagamo.com.tw/)
 - [Cardinal Blue](http://cardinalblue.com/)
 - [CodeGreen](http://codegreenit.com/)
 - codementor 

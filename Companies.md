@@ -19,6 +19,7 @@
 - [ikala](http://www.ikala.tv/)
 - [i-TRUE](http://www.itrue.com.tw/)
 - [Jungllle](http://jungllle.com)
+- [KumaWash](http://newsroom.kumawash.com/join-us)
 - [KKTIX](https://kktix.com/) - :cat2::cat2::cat2::cat2::cat2: [Jobs](http://jobs.kktix.cc/) :cat2::cat2::cat2::cat2::cat2:
 - [臉紅紅](https://lianhonghong.com)
 - [Listia](https://www.listia.com)

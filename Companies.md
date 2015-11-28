@@ -9,7 +9,7 @@
 - [幫你優 BoniO Inc.](https://www.facebook.com/bonio.tw) = [PaGamO](https://official.pagamo.com.tw/)
 - [Cardinal Blue](http://cardinalblue.com/)
 - [CodeGreen](http://codegreenit.com/)
-- codementor 
+- [Codementor](https://www.codementor.io/)
 - [Dappei 高質感服飾穿搭社群](http://dappei.com/)
 - [ECOWORK] (http://www.ecowork.com/)
 - [Faria](http://faria.co/)

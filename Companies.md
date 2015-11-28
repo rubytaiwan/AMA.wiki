@@ -36,7 +36,7 @@
 - [Worknowapp 打工趣](https://worknowapp.com)
 - [時刻旅行 Tripmoment](http://tripmoment.com/)
 - [T客邦](http://www.techbang.com/)
-- [u3d](http://www.u3dspace.com/tw/index.html)
+- [u3d](http://www.u3dspace.com/)
 - [你知我知好學網 uknowiknow](http://uknowiknow.com/)
 - [vpon](http://www.vpon.com/zh-tw/)
 - [三立電視台](https://setjob.herokuapp.com/)

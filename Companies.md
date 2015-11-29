@@ -18,7 +18,7 @@
 - [hypo](http://hypo.cc/)
 - [ikala](http://www.ikala.tv/)
 - [i-TRUE](http://www.itrue.com.tw/)
-- [Jungllle](http://jungllle.com) -  :space_invader::space_invader:[StickerHD 百變怪貼紙](https://stickerhd.com/):space_invader::space_invader: 歡迎想印貼紙的社群聯絡!
+- [Jungllle](http://jungllle.com) -  :space_invader::space_invader:[StickerHD 百變怪貼紙](https://stickerhd.com/):space_invader::space_invader: 歡迎想印貼紙的社群[聯絡](mailto:stickerhd@jungllle.com)!
 - [KumaWash](http://newsroom.kumawash.com/join-us)
 - [KKTIX](https://kktix.com/) - :cat2::cat2::cat2::cat2::cat2: [Jobs](http://jobs.kktix.cc/) :cat2::cat2::cat2::cat2::cat2:
 - [臉紅紅](https://lianhonghong.com)

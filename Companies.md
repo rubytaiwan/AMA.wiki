@@ -19,7 +19,7 @@
 - [ikala](http://www.ikala.tv/)
 - [i-TRUE](http://www.itrue.com.tw/)
 - [Jungllle](http://jungllle.com) -  :space_invader::space_invader:[StickerHD 百變怪貼紙](https://stickerhd.com/):space_invader::space_invader: 歡迎想印貼紙的社群[聯絡](mailto:stickerhd@jungllle.com)!
-- [KumaWash](http://newsroom.kumawash.com/join-us)
+- [KumaWash](https://kumawash.com) - :shirt:[工程師招募中](https://newsroom.kumawash.com/career.html):shirt:
 - [KKTIX](https://kktix.com/) - :cat2::cat2::cat2::cat2::cat2: [Jobs](http://jobs.kktix.cc/) :cat2::cat2::cat2::cat2::cat2:
 - [臉紅紅](https://lianhonghong.com)
 - [Listia](https://www.listia.com)
@@ -45,7 +45,7 @@
 - 布魯貝克 - [排一下](http://waitable.tw)
 - [我印 commandp](https://commandp.com/)
 - [手打拍賣](https://solda.io/)
-- [凌典科技](https://www.ptt.cc/bbs/Ruby/M.1444253875.A.6B0.html)- hiring
+- [凌典科技](https://www.ptt.cc/bbs/Ruby/M.1444253875.A.6B0.html)
 - [果實夥伴](http://www.onead.com.tw/jobs/) - known as OneAD, hiring software engineers
 - [貝殼放大](http://www.backer-founder.com/)
 - [財報狗](http://statementdog.com/)

@@ -5,6 +5,7 @@
 - [akatsuki 曉數碼](http://aktsk.com.tw/)
 - [ALFRED 呼叫阿福](https://getalfred.com/)
 - [ALPHA Camp](https://alphacamp.co)
+- [Amaze 快租時尚](https://www.amazefashion.com.tw/)
 - [Bitoex](https://www.bitoex.com/)
 - [幫你優 BoniO Inc.](https://www.facebook.com/bonio.tw) = [PaGamO](https://official.pagamo.com.tw/)
 - [Cardinal Blue](http://cardinalblue.com/)

@@ -27,6 +27,7 @@
 - [Listia](https://www.listia.com)
 - [livehouse.in](https://livehouse.in/) - :crown: [Come and Join Us!](https://livehouse.in/recruit) :crown: 
 - [MaiCoin](https://www.maicoin.com/zh-TW)
+- [Nextlink 博弘雲端科技](https://www.nextlink.cloud/)
 - [Optimis](http://www.optimiscorp.com/)
 - [oSolve](http://osolve.com/)
 - [oursky](https://oursky.com/)

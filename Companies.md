@@ -2,6 +2,7 @@
 
 - [5xRuby 五倍紅寶石](http://5xruby.tw/) (誠徵 Rails 工程師 [傳送門](http://5xruby.tw/posts/recruit-senior-rails-developers))
 - [ABAgile](https://www.abagile.com/)
+- [AIHAO 愛好資訊科技](https://aihao.tw)
 - [akatsuki 曉數碼](http://aktsk.com.tw/)
 - [ALFRED 呼叫阿福](https://getalfred.com/)
 - [ALPHA Camp](https://alphacamp.co)

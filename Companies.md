@@ -17,6 +17,7 @@
 - [Faria](http://faria.co/)
 - [Growth School](http://www.growthschool.com/)
 - [GoodLife 好生活](http://goodlife.tw/)
+- [GoSky](https://gosky-ai-inc.breezy.hr/)
 - [hypo](http://hypo.cc/)
 - [ikala](http://www.ikala.tv/)
 - [i-TRUE](http://www.itrue.com.tw/)

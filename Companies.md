@@ -17,7 +17,7 @@
 - [Faria](http://faria.co/)
 - [Growth School](http://www.growthschool.com/)
 - [GoodLife 好生活](http://goodlife.tw/)
-- [GoSky 構思](https://gosky-ai-inc.breezy.hr/) 🔥🔥誠徵後端工程師
+- [GoSky 構思](https://go.goskyai.com/3xhbt6/) 🔥🔥誠徵後端工程師
 - [hypo](http://hypo.cc/)
 - [ikala](http://www.ikala.tv/)
 - [i-TRUE](http://www.itrue.com.tw/)
